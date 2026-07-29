@@ -1,0 +1,17 @@
+[0.898s] Invoking command in '/workspace/autonomous_racing/build/auto_racing': PYTHONPATH=/workspace/autonomous_racing/build/auto_racing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/autonomous_racing/install/auto_racing/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/autonomous_racing/build/auto_racing/build --no-deps symlink_data
+[1.108s] running develop
+[1.211s] running egg_info
+[1.211s] writing auto_racing.egg-info/PKG-INFO
+[1.211s] writing dependency_links to auto_racing.egg-info/dependency_links.txt
+[1.212s] writing entry points to auto_racing.egg-info/entry_points.txt
+[1.212s] writing requirements to auto_racing.egg-info/requires.txt
+[1.212s] writing top-level names to auto_racing.egg-info/top_level.txt
+[1.216s] reading manifest file 'auto_racing.egg-info/SOURCES.txt'
+[1.217s] writing manifest file 'auto_racing.egg-info/SOURCES.txt'
+[1.218s] running build_ext
+[1.218s] Creating /workspace/autonomous_racing/install/auto_racing/lib/python3.10/site-packages/auto-racing.egg-link (link to .)
+[1.219s] Installing sim_node script to /workspace/autonomous_racing/install/auto_racing/lib/auto_racing
+[1.219s] 
+[1.219s] Installed /workspace/autonomous_racing/build/auto_racing
+[1.220s] running symlink_data
+[1.245s] Invoked command in '/workspace/autonomous_racing/build/auto_racing' returned '0': PYTHONPATH=/workspace/autonomous_racing/build/auto_racing/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/autonomous_racing/install/auto_racing/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/autonomous_racing/build/auto_racing/build --no-deps symlink_data

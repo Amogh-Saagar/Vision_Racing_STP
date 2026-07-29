@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+auto_racing/__init__.py
+auto_racing/sim_node.py
+auto_racing.egg-info/PKG-INFO
+auto_racing.egg-info/SOURCES.txt
+auto_racing.egg-info/dependency_links.txt
+auto_racing.egg-info/entry_points.txt
+auto_racing.egg-info/requires.txt
+auto_racing.egg-info/top_level.txt
+auto_racing.egg-info/zip-safe
+resource/auto_racing

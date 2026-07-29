@@ -1,0 +1,23 @@
+running develop
+running egg_info
+creating auto_racing.egg-info
+writing auto_racing.egg-info/PKG-INFO
+writing dependency_links to auto_racing.egg-info/dependency_links.txt
+writing entry points to auto_racing.egg-info/entry_points.txt
+writing requirements to auto_racing.egg-info/requires.txt
+writing top-level names to auto_racing.egg-info/top_level.txt
+writing manifest file 'auto_racing.egg-info/SOURCES.txt'
+reading manifest file 'auto_racing.egg-info/SOURCES.txt'
+writing manifest file 'auto_racing.egg-info/SOURCES.txt'
+running build_ext
+Creating /workspace/autonomous_racing/install/auto_racing/lib/python3.10/site-packages/auto-racing.egg-link (link to .)
+
+Installed /workspace/autonomous_racing/build/auto_racing
+running symlink_data
+creating /workspace/autonomous_racing/install/auto_racing/share/ament_index
+creating /workspace/autonomous_racing/install/auto_racing/share/ament_index/resource_index
+creating /workspace/autonomous_racing/install/auto_racing/share/ament_index/resource_index/packages
+symbolically linking /workspace/autonomous_racing/build/auto_racing/resource/auto_racing -> /workspace/autonomous_racing/install/auto_racing/share/ament_index/resource_index/packages
+symbolically linking /workspace/autonomous_racing/build/auto_racing/package.xml -> /workspace/autonomous_racing/install/auto_racing/share/auto_racing
+creating /workspace/autonomous_racing/install/auto_racing/share/auto_racing/launch
+creating /workspace/autonomous_racing/install/auto_racing/share/auto_racing/config
